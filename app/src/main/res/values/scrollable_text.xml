@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="scrollable_text"><![CDATA[
+    <p>At MEDread, your privacy is important to us. This Data Privacy Policy explains how we collect, use, store, and protect your personal information when you use our app.</p>
+
+    <p><b>1. Information We Collect</b><br/>
+    To provide our services, we may collect the following data:<br/>
+    • User account data: such as your name, email address, and login credentials.<br/>
+    • Prescription images: photos you upload for recognition.<br/>
+    • Prescription results: the interpreted text (medicine names, dosage, etc.).<br/>
+    • Usage data: basic app interaction logs to improve our services.</p>
+
+    <p><b>2. Purpose of Data Collection</b><br/>
+    We collect and process your data to:<br/>
+    • Accurately interpret prescriptions using AI-powered OCR.<br/>
+    • Save and display your prescription records for your convenience.<br/>
+    • Help you manage your medicine schedule (optional).<br/>
+    • Improve the app\'s performance and user experience.</p>
+
+    <p><b>3. Data Protection Measures</b><br/>
+    Your data is stored securely and is only accessible to you, we implement:<br/>
+    • Encryption of stored and transmitted data.<br/>
+    • Limited access to data through login authentication.<br/>
+    • No sharing of personal data to third parties without your explicit consent.</p>
+
+    <p><b>4. User Control and Consent</b><br/>
+    You have full control over your data and can choose to delete your stored prescriptions at any time.<br/><br/>
+    By using MEDread, you consent to the collection and processing of your data as outlined in this policy.</p>
+
+    <p><b>5. Limitations</b><br/>
+    MEDread is intended to assist, not replace, professional healthcare advice. We do not guarantee 100% accuracy in prescription interpretation, and it is your responsibility to verify information with a licensed medical professional.</p>
+]]></string>
+</resources>

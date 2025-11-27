@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- styles.xml -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Set default font for all text views -->
+        <item name="android:fontFamily">@font/font</item>
+        <item name="fontFamily">@font/font</item> <!-- For Material Components -->
+
+        <!-- Material Components theme colors -->
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/success_green</item>
+        <item name="colorSecondaryVariant">@color/secondary_light</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="android:colorBackground">@color/background_color</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorSurface">@android:color/white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorError">@color/error_red</item>
+        <item name="colorOnError">@android:color/white</item>
+    </style>
+
+    <!-- CalendarView date text -->
+    <style name="CustomCalendarDateText">
+        <item name="android:textColor">#345C72</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="CalendarTheme">
+        <item name="android:colorBackground">@android:color/white</item>
+        <item name="android:textColorPrimary">#345C72</item>
+        <item name="android:textColorSecondary">#666666</item>
+        <item name="android:colorAccent">#4CAF50</item>
+    </style>
+
+</resources>

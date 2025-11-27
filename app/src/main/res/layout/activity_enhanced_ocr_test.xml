@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".EnhancedOcrTestActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enhanced OCR Test"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Vocabulary Statistics -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Vocabulary Statistics"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/vocabularyStatsTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#f0f0f0"
+            android:padding="8dp"
+            android:textSize="12sp"
+            android:textColor="#333333"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Test Buttons -->
+        <Button
+            android:id="@+id/selectImageButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Image for OCR Test"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/testVocabularyButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Test Vocabulary Functions"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/testPostProcessorButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Test Post-Processor"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Results -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Test Results"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/resultTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="200dp"
+            android:background="#f8f8f8"
+            android:padding="12dp"
+            android:textSize="12sp"
+            android:textColor="#222222"
+            android:fontFamily="monospace"
+            android:scrollbars="vertical"
+            android:text="Select a test option above to see results..." />
+
+    </LinearLayout>
+
+</ScrollView>

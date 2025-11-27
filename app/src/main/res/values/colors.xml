@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bg_color">#345C72</color>
+    <color name="background_color">#F5F5F5</color>
+    <color name="orange">#F46530</color>
+    <color name="bg_mainblue">#f8fffe</color>
+    <color name="text_primary">#345C72</color>
+    <color name="text_secondary">#666666</color>
+    <color name="divider">#345C72</color>
+    <color name="primary_dark">#345C72</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="error_red">#F44336</color>
+    <color name="secondary_blue">#4CAF50</color>
+    <color name="success_green">#4CAF50</color>
+    <color name="warning_orange">#F46530</color>
+    <color name="primary_blue">#345C72</color>
+    <color name="accent_purple">#673AB7</color>
+    <color name="accent_green">#4CAF50</color>
+    <color name="rating_good">#4CAF50</color>
+    <color name="rating_excellent">#2E7D32</color>
+    <color name="divider_color">#DDDDDD</color>
+    <color name="primary_light">#5C8CA7</color>
+    <color name="secondary_light">#90CAF9</color>
+    <color name="info_background">#E3F2FD</color>
+    <color name="info_dark">#1565C0</color>
+
+    <!-- Material Design 3 Color attributes -->
+    <color name="material_color_primary">#345C72</color>
+    <color name="material_color_on_primary">#FFFFFF</color>
+    <color name="material_color_primary_container">#D4EDF4</color>
+    <color name="material_color_on_primary_container">#345C72</color>
+    <color name="material_color_secondary">#4CAF50</color>
+    <color name="material_color_on_secondary">#FFFFFF</color>
+    <color name="material_color_secondary_container">#C8E6C9</color>
+    <color name="material_color_on_secondary_container">#2E7D32</color>
+    <color name="material_color_surface">#FFFFFF</color>
+    <color name="material_color_on_surface">#345C72</color>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default dimensions for phones -->
+    <dimen name="notification_padding">16dp</dimen>
+    <dimen name="notification_margin">8dp</dimen>
+    <dimen name="header_text_size">20sp</dimen>
+    <dimen name="body_text_size">16sp</dimen>
+    <dimen name="small_text_size">14sp</dimen>
+    <dimen name="button_padding">12dp</dimen>
+    <dimen name="button_margin">8dp</dimen>
+    <dimen name="card_corner_radius">8dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="item_spacing">8dp</dimen>    <dimen name="large_spacing">24dp</dimen>
+    <dimen name="medium_spacing">16dp</dimen>
+    <dimen name="small_spacing">8dp</dimen>
+    <dimen name="back_button_size">48dp</dimen>
+    <dimen name="back_button_padding">12dp</dimen>
+</resources>

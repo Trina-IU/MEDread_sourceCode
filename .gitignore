@@ -1,0 +1,155 @@
+# Python venvs and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Training artifacts
+training/**/external/
+training/**/runs/
+training/**/outputs/
+training/**/*.log
+*.pt
+*.pth
+*.onnx
+
+# IDE/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle files
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.DS_Store
+*.log
+.navigation/
+
+# Android Profiling
+*.hprof
+
+# Keystore files (sensitive)
+*.jks
+*.keystore
+
+# Local configuration files (contain paths and API keys)
+local.properties
+gradle.properties
+
+# Google Services & Firebase (contain sensitive API keys)
+google-services.json
+google-services-debug.json
+google-services-release.json
+
+# Firebase config files (may contain sensitive data)
+.firebaserc
+firebase.json
+firestore.rules
+firestore.indexes.json
+storage.rules
+database.rules.json
+
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (for functions)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.venv
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OpenCV
+OpenCV-android-sdk/sdk/build/
+OpenCV-android-sdk/samples/build/
+
+# Additional sensitive files
+app/src/main/res/raw/credentials.json
+app/src/main/res/raw/*.json
+app/src/main/assets/*.json
+app/src/main/assets/*.properties
+app/src/main/res/values/secrets.xml
+app/src/main/res/values/api_keys.xml
+app/src/main/res/values/credentials.xml
+app/src/main/res/values/keys.xml
+app/src/main/res/values/passwords.xml
+app/src/main/res/values/tokens.xml
+
+# Service account and other credential files (avoid committing keys)
+serviceAccountKey.json
+service-account*.json
+**/serviceAccount*.json
+**/service-account*.json
+*.serviceaccount.json
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Editor files
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Thesis and documentation files
+*.docx
+*.doc
+*.pdf
+Group_8_Thesis_Proposal_Manuscript.*
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Build artifacts
+dist/
+lib/
+
+# Large model files (too big for GitHub)
+app/src/main/assets/model.safetensors
+app/src/main/assets/handwritten.h5
